@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games Premium</title>
+  <style>
+    /* ====== ESTILOS BASE ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background: linear-gradient(to bottom, #66ccff, #0099cc);
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* ====== CABECERA ====== */
+    header {
+      text-align: center;
+      padding: 60px 20px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #fff;
+      text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+      font-weight: bold;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #e0f7ff;
+      margin-top: 10px;
+    }
+
+    /* ====== CONTENEDOR DE JUEGOS ====== */
+    .content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 40px 20px 100px;
+    }
+
+    /* ====== TARJETAS DE JUEGO ====== */
+    .game {
+      background-color: rgba(0, 0, 0, 0.35);
+      padding: 15px;
+      border-radius: 15px;
+      width: 300px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .game img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    }
+
+    .game h2 {
+      margin: 10px 0 5px;
+      color: #ffeb99;
+      font-size: 1.3rem;
+    }
+
+    .game p {
+      font-size: 1rem;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .button {
+      background-color: #ffcc00;
+      color: #333;
+      font-size: 1rem;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      width: 100%;
+      transition: background-color 0.3s;
+    }
+
+    .button:hover {
+      background-color: #ff9900;
+    }
+
+    /* ====== RESPONSIVE ====== */
+    @media (max-width: 1000px) {
+      header h1 {
+        font-size: 2.5rem;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .game {
+        width: 90%;
+      }
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+
+    /* ====== BOTÓN SUBIR ====== */
+    .scroll-to-top {
+      position: fixed;
+      right: 20px;
+      bottom: 30px;
+      background-color: #ffcc00;
+      color: #333;
+      font-size: 1.5rem;
+      padding: 15px;
+      border-radius: 50%;
+      cursor: pointer;
+      border: none;
+      display: none;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+      transition: background-color 0.3s;
+    }
+
+    .scroll-to-top:hover {
+      background-color: #ff9900;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== CABECERA ====== -->
+  <header>
+    <h1>Games Premium</h1>
+    <p>Descarga gratis los mejores juegos para PC</p>
+  </header>
+
+  <!-- ====== CONTENEDOR DE JUEGOS ====== -->
+  <div class="content">
+
+    <!-- Counter-Strike -->
+    <div class="game">
+      <h2>Counter-Strike 1.6</h2>
+      <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/10/header.jpg" alt="Counter-Strike 1.6">
+      <p>El clásico FPS competitivo. ¡Haz clic para descargar!</p>
+      <a href="https://www.mediafire.com/file/ag28b7eumf10go2" target="_blank">
+        <button class="button">Descargar Counter-Strike</button>
+      </a>
+    </div>
+
+    <!-- Hollow Knight Silksong -->
+    <div class="game">
+      <h2>Hollow Knight: Silksong</h2>
+      <img src="https://cdn.akamai.steamstatic.com/steam/apps/1030300/header.jpg" alt="Hollow Knight Silksong">
+      <p>Aventura 2D llena de acción y misterio. ¡Haz clic para descargar!</p>
+      <a href="https://www.mediafire.com/file/7duqlgl7a8i0xn4" target="_blank">
+        <button class="button">Descargar Silksong</button>
+      </a>
+    </div>
+
+    <!-- Left 4 Dead 2 -->
+    <div class="game">
+      <h2>Left 4 Dead 2</h2>
+      <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg" alt="Left 4 Dead 2">
+      <p>Sobrevive a hordas de zombis con tus amigos. ¡Haz clic para descargar!</p>
+      <a href="https://www.mediafire.com/file/2mjvbdz0illke17" target="_blank">
+        <button class="button">Descargar L4D2</button>
+      </a>
+    </div>
+
+    <!-- Halo 3 -->
+    <div class="game">
+      <h2>Halo 3</h2>
+      <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1064270/header.jpg" alt="Halo 3">
+      <p>El legendario regreso del Jefe Maestro. ¡Haz clic para descargar!</p>
+      <a href="https://gofile.io/d/Wdzwcd" target="_blank">
+        <button class="button">Descargar Halo 3</button>
+      </a>
+    </div>
+
+    <!-- Halo 2 -->
+    <div class="game">
+      <h2>Halo 2</h2>
+      <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1064271/header.jpg" alt="Halo 2">
+      <p>La guerra entre humanos y Covenant continúa. ¡Haz clic para descargar!</p>
+      <a href="https://www.mediafire.com/file/9hwpfrhpurxqyg2" target="_blank">
+        <button class="button">Descargar Halo 2</button>
+      </a>
+    </div>
+
+    <!-- Minecraft Java Edition -->
+    <div class="game">
+      <h2>Minecraft Java Edition</h2>
+      <img src="https://i.imgur.com/qeKqRzW.jpeg" alt="Minecraft Java Edition">
+      <p>Explora, construye y sobrevive en el mundo infinito de bloques. ¡Haz clic para descargar!</p>
+      <a href="https://www.mediafire.com/file/e28gcx1zx0lc539" target="_blank">
+        <button class="button">Descargar Minecraft</button>
+      </a>
+    </div>
+
+    <!-- GTA V -->
+    <div class="game">
+      <h2>Grand Theft Auto V (GTA V)</h2>
+      <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg" alt="GTA V">
+      <p>Vive la acción y el crimen en Los Santos. ¡Haz clic para descargar!</p>
+      <a href="https://gofile.io/d/w6C0aj" target="_blank">
+        <button class="button">Descargar GTA V</button>
+      </a>
+    </div>
+
+  </div>
+
+  <!-- ====== BOTÓN SUBIR ====== -->
+  <button class="scroll-to-top" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });">&#8593;</button>
+
+  <script>
+    const scrollBtn = document.querySelector('.scroll-to-top');
+    window.addEventListener('scroll', () => {
+      scrollBtn.style.display = window.scrollY > 300 ? 'block' : 'none';
+    });
+  </script>
+
+</body>
+</html>
